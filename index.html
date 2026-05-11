@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikita Gupta — Technical Business Analyst</title>
+  <meta name="description" content="Technical Business Analyst with 8+ years across payments, banking & enterprise tech on 3 continents. Certified Scrum Master. Azure Analyst." />
+  <meta property="og:title" content="Nikita Gupta — Technical Business Analyst" />
+  <meta property="og:description" content="I don't just gather requirements. I investigate problems." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #faf9f7;
+      --bg2: #f2f0ec;
+      --bg3: #e8e5df;
+      --text: #1a1916;
+      --text2: #5a5750;
+      --text3: #9a968e;
+      --border: rgba(26,25,22,0.1);
+      --border2: rgba(26,25,22,0.18);
+      --accent: #1a1916;
+      --serif: 'DM Serif Display', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+      --radius: 10px;
+      --radius-lg: 14px;
+      --max: 760px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111009;
+        --bg2: #1c1b17;
+        --bg3: #26241e;
+        --text: #f0ede6;
+        --text2: #a8a49a;
+        --text3: #6a665e;
+        --border: rgba(240,237,230,0.1);
+        --border2: rgba(240,237,230,0.18);
+        --accent: #f0ede6;
+      }
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg);
+      border-bottom: 0.5px solid var(--border);
+      padding: 0.9rem 0;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .nav-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 18px;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      color: var(--text2);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 6rem 0 4rem;
+      border-bottom: 0.5px solid var(--border);
+    }
+
+    .tag {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text3);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-name {
+      font-family: var(--serif);
+      font-size: clamp(52px, 8vw, 80px);
+      line-height: 1.05;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-name em {
+      font-style: italic;
+      color: var(--text2);
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      color: var(--text2);
+      line-height: 1.7;
+      max-width: 520px;
+      margin-bottom: 2rem;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 2.5rem;
+    }
+
+    .pill {
+      font-size: 12px;
+      padding: 5px 13px;
+      border-radius: 20px;
+      border: 0.5px solid var(--border2);
+      color: var(--text2);
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+      cursor: default;
+    }
+
+    .pill:hover {
+      border-color: var(--text3);
+      color: var(--text);
+      background: var(--bg2);
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 0.5px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .stat {
+      background: var(--bg);
+      padding: 1.25rem;
+    }
+
+    .stat-num {
+      font-family: var(--serif);
+      font-size: 36px;
+      line-height: 1;
+      color: var(--text);
+    }
+
+    .stat-lbl {
+      font-size: 12px;
+      color: var(--text3);
+      margin-top: 4px;
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      padding: 3.5rem 0;
+      border-bottom: 0.5px solid var(--border);
+    }
+
+    section:last-of-type { border-bottom: none; }
+
+    .sec-label {
+      font-size: 11px;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--text3);
+      margin-bottom: 1.75rem;
+    }
+
+    /* ── QUOTE ── */
+    .quote {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(20px, 3vw, 24px);
+      line-height: 1.5;
+      color: var(--text2);
+      border-left: 2px solid var(--border2);
+      padding-left: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    /* ── NARRATIVE CARDS ── */
+    .narrative {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .n-card {
+      background: var(--bg2);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      transition: background 0.2s;
+    }
+
+    .n-card:hover { background: var(--bg3); }
+
+    .n-num {
+      font-family: var(--serif);
+      font-size: 38px;
+      color: var(--text3);
+      line-height: 1;
+      margin-bottom: 0.75rem;
+    }
+
+    .n-verb {
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .n-desc {
+      font-size: 13px;
+      color: var(--text2);
+      line-height: 1.65;
+    }
+
+    /* ── VALUE PROPS ── */
+    .vp-list { display: flex; flex-direction: column; gap: 1.25rem; }
+
+    .vp-row {
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .vp-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius);
+      background: var(--bg2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 19px;
+      color: var(--text2);
+      flex-shrink: 0;
+      transition: background 0.2s;
+    }
+
+    .vp-row:hover .vp-icon { background: var(--bg3); }
+
+    .vp-title { font-size: 15px; font-weight: 500; margin-bottom: 4px; }
+    .vp-body { font-size: 14px; color: var(--text2); line-height: 1.65; }
+
+    /* ── GEO BAR ── */
+    .geo-bar {
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      border-radius: var(--radius);
+      border: 0.5px solid var(--border);
+      margin-bottom: 2rem;
+    }
+
+    .geo-stop {
+      flex: 1;
+      padding: 12px 10px;
+      text-align: center;
+      border-right: 0.5px solid var(--border);
+      transition: background 0.2s;
+      cursor: default;
+    }
+
+    .geo-stop:last-child { border-right: none; }
+    .geo-stop:hover { background: var(--bg2); }
+
+    .geo-country { font-weight: 500; font-size: 13px; display: block; }
+    .geo-co { color: var(--text3); font-size: 11px; display: block; margin-top: 2px; }
+    .geo-arrow { color: var(--text3); font-size: 13px; padding: 0 4px; flex-shrink: 0; }
+
+    /* ── TIMELINE ── */
+    .tl { display: flex; flex-direction: column; }
+
+    .tl-row {
+      display: grid;
+      grid-template-columns: 100px 20px 1fr;
+      gap: 0 14px;
+      align-items: start;
+    }
+
+    .tl-date {
+      font-size: 12px;
+      color: var(--text3);
+      padding-top: 3px;
+      text-align: right;
+    }
+
+    .tl-spine {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .tl-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--text3);
+      margin-top: 4px;
+      flex-shrink: 0;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .tl-row:hover .tl-dot {
+      transform: scale(1.55);
+      background: var(--text2);
+    }
+
+    .tl-conn {
+      width: 1px;
+      background: var(--border);
+      flex: 1;
+      min-height: 20px;
+    }
+
+    .tl-content { padding-bottom: 1.5rem; }
+    .tl-role { font-size: 15px; font-weight: 500; }
+    .tl-org { font-size: 14px; color: var(--text2); }
+    .tl-detail { font-size: 12px; color: var(--text3); margin-top: 2px; }
+
+    /* ── RESULTS ── */
+    .results {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .r-card {
+      border: 0.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      background: var(--bg);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .r-card:hover {
+      border-color: var(--border2);
+      background: var(--bg2);
+    }
+
+    .r-num {
+      font-family: var(--serif);
+      font-size: 40px;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .r-desc { font-size: 14px; color: var(--text2); line-height: 1.55; }
+
+    /* ── SKILLS ── */
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 9px;
+    }
+
+    .s-item {
+      background: var(--bg2);
+      border-radius: var(--radius);
+      padding: 11px 14px;
+      font-size: 13px;
+      color: var(--text2);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .s-item:hover { background: var(--bg3); color: var(--text); }
+    .s-item i { font-size: 17px; }
+
+    /* ── CONTACT ── */
+    .contact-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .c-link {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 14px;
+      color: var(--text2);
+      text-decoration: none;
+      border: 0.5px solid var(--border2);
+      border-radius: 22px;
+      padding: 8px 16px;
+      transition: color 0.2s, border-color 0.2s, background 0.2s;
+    }
+
+    .c-link:hover {
+      color: var(--text);
+      border-color: var(--text3);
+      background: var(--bg2);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 2rem 0;
+      border-top: 0.5px solid var(--border);
+      text-align: center;
+      font-size: 12px;
+      color: var(--text3);
+    }
+
+    /* ── ANIMATIONS ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.in { opacity: 1; transform: translateY(0); }
+
+    .stagger-1 { transition-delay: 0.06s; }
+    .stagger-2 { transition-delay: 0.13s; }
+    .stagger-3 { transition-delay: 0.20s; }
+    .stagger-4 { transition-delay: 0.27s; }
+    .stagger-5 { transition-delay: 0.34s; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .narrative { grid-template-columns: 1fr; }
+      .results { grid-template-columns: 1fr; }
+      .stats-row { grid-template-columns: 1fr; gap: 0; }
+      .stat { border-bottom: 0.5px solid var(--border); }
+      .stat:last-child { border-bottom: none; }
+      .geo-bar { flex-direction: column; }
+      .geo-stop { border-right: none; border-bottom: 0.5px solid var(--border); width: 100%; }
+      .geo-stop:last-child { border-bottom: none; }
+      .geo-arrow { display: none; }
+      .tl-row { grid-template-columns: 80px 16px 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Nikita Gupta</a>
+      <ul class="nav-links">
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="container">
+    <div class="hero">
+      <p class="tag reveal">Technical Business Analyst · Azure Analyst · Certified Scrum Master (CSM®)</p>
+      <h1 class="hero-name reveal stagger-1">Nikita <em>Gupta</em></h1>
+      <p class="hero-subtitle reveal stagger-2">8+ years translating complex business visions into shipped, scalable products — across payments, core banking, and enterprise tech on three continents.</p>
+      <div class="pills reveal stagger-3">
+        <span class="pill">Digital Banking</span>
+        <span class="pill">UPI & Payments</span>
+        <span class="pill">Power BI</span>
+        <span class="pill">Microsoft Azure</span>
+        <span class="pill">Agile / Scrum</span>
+        <span class="pill">API Integrations</span>
+        <span class="pill">PL/SQL</span>
+        <span class="pill">BRD / FRD</span>
+        <span class="pill">JIRA</span>
+        <span class="pill">RPA</span>
+      </div>
+      <div class="stats-row reveal stagger-4">
+        <div class="stat">
+          <div class="stat-num" data-count="8" data-suffix="+">0+</div>
+          <div class="stat-lbl">Years experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-count="25" data-suffix="+">0+</div>
+          <div class="stat-lbl">Power BI dashboards</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-count="3">0</div>
+          <div class="stat-lbl">Continents delivered</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPROACH -->
+  <section id="approach">
+    <div class="container">
+      <p class="sec-label reveal">How I work</p>
+      <div class="quote reveal stagger-1">"I don't just gather requirements. I investigate problems."</div>
+      <div class="narrative">
+        <div class="n-card reveal stagger-1">
+          <div class="n-num">01</div>
+          <div class="n-verb">Investigate</div>
+          <div class="n-desc">Stakeholder interviews, data audits, root cause analysis, process mapping. I find the "why" behind every request before a single line is written.</div>
+        </div>
+        <div class="n-card reveal stagger-2">
+          <div class="n-num">02</div>
+          <div class="n-verb">Architect</div>
+          <div class="n-desc">BRDs, FRDs, data flow diagrams, API integration specs, RACI matrices, user stories. I design the bridge between vision and execution.</div>
+        </div>
+        <div class="n-card reveal stagger-3">
+          <div class="n-num">03</div>
+          <div class="n-verb">Deliver</div>
+          <div class="n-desc">Sprint ownership, UAT sign-off, cross-functional alignment. Measurable outcomes, not just documentation — every time.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE PROPS -->
+  <section>
+    <div class="container">
+      <p class="sec-label reveal">Value propositions</p>
+      <div class="vp-list">
+        <div class="vp-row reveal stagger-1">
+          <div class="vp-icon"><i class="ti ti-arrows-exchange" aria-hidden="true"></i></div>
+          <div>
+            <div class="vp-title">The bridge builder</div>
+            <div class="vp-body">Fluent in both business strategy and engineering execution. Stakeholders get requirements they understand; engineering teams get specs they can actually build. No more expensive rework from misalignment.</div>
+          </div>
+        </div>
+        <div class="vp-row reveal stagger-2">
+          <div class="vp-icon"><i class="ti ti-building-bank" aria-hidden="true"></i></div>
+          <div>
+            <div class="vp-title">Payments & banking insider</div>
+            <div class="vp-body">Deep expertise across UPI reconciliation, digital wallets, core banking re-engineering, and cross-border payment flows — built across 8 years in production environments, not absorbed from textbooks.</div>
+          </div>
+        </div>
+        <div class="vp-row reveal stagger-3">
+          <div class="vp-icon"><i class="ti ti-chart-arrows" aria-hidden="true"></i></div>
+          <div>
+            <div class="vp-title">The outcome architect</div>
+            <div class="vp-body">Every engagement ends with measurable transformation: processes redesigned, error rates slashed, satisfaction scores moved. Not just artifacts delivered — real, quantified business impact.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results">
+    <div class="container">
+      <p class="sec-label reveal">Delivered results</p>
+      <div class="results">
+        <div class="r-card reveal stagger-1">
+          <div class="r-num" data-count="40" data-suffix="%">0%</div>
+          <div class="r-desc">Reduction in processing time via RPA implementation</div>
+        </div>
+        <div class="r-card reveal stagger-2">
+          <div class="r-num" data-count="28" data-suffix="%">0%</div>
+          <div class="r-desc">Improvement in customer satisfaction scores</div>
+        </div>
+        <div class="r-card reveal stagger-3">
+          <div class="r-num">&lt;1%</div>
+          <div class="r-desc">UPI reconciliation error rate after full automation</div>
+        </div>
+        <div class="r-card reveal stagger-4">
+          <div class="r-num" data-count="15" data-suffix="+">0+</div>
+          <div class="r-desc">Member cross-functional teams led through full SDLC</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <p class="sec-label reveal">Global delivery footprint</p>
+      <div class="geo-bar reveal">
+        <div class="geo-stop"><span class="geo-country">India</span><span class="geo-co">Paytm · IPPB</span></div>
+        <span class="geo-arrow">→</span>
+        <div class="geo-stop"><span class="geo-country">Australia</span><span class="geo-co">Bank of Queensland</span></div>
+        <span class="geo-arrow">→</span>
+        <div class="geo-stop"><span class="geo-country">USA / Mexico</span><span class="geo-co">Owens Illinois</span></div>
+        <span class="geo-arrow">→</span>
+        <div class="geo-stop"><span class="geo-country">Europe</span><span class="geo-co">Nestlé</span></div>
+      </div>
+      <div class="tl">
+        <div class="tl-row reveal stagger-1">
+          <div class="tl-date">2025 – present</div>
+          <div class="tl-spine"><div class="tl-dot"></div><div class="tl-conn"></div></div>
+          <div class="tl-content">
+            <div class="tl-role">Azure Analyst</div>
+            <div class="tl-org">DXC Technology · Nestlé, Switzerland</div>
+            <div class="tl-detail">FMCG · Europe</div>
+          </div>
+        </div>
+        <div class="tl-row reveal stagger-2">
+          <div class="tl-date">May – Oct 2025</div>
+          <div class="tl-spine"><div class="tl-dot"></div><div class="tl-conn"></div></div>
+          <div class="tl-content">
+            <div class="tl-role">Technical Business Analyst</div>
+            <div class="tl-org">DXC Technology · Owens Illinois, USA / Mexico</div>
+            <div class="tl-detail">Infrastructure & Power BI</div>
+          </div>
+        </div>
+        <div class="tl-row reveal stagger-2">
+          <div class="tl-date">2023 – 2025</div>
+          <div class="tl-spine"><div class="tl-dot"></div><div class="tl-conn"></div></div>
+          <div class="tl-content">
+            <div class="tl-role">Technical Business Analyst</div>
+            <div class="tl-org">DXC Technology · Bank of Queensland</div>
+            <div class="tl-detail">Core banking re-engineering · Australia</div>
+          </div>
+        </div>
+        <div class="tl-row reveal stagger-3">
+          <div class="tl-date">2022 – 2023</div>
+          <div class="tl-spine"><div class="tl-dot"></div><div class="tl-conn"></div></div>
+          <div class="tl-content">
+            <div class="tl-role">Professional Application Delivery</div>
+            <div class="tl-org">DXC Technology · IPPB, India</div>
+            <div class="tl-detail">Payments & analytics</div>
+          </div>
+        </div>
+        <div class="tl-row reveal stagger-4">
+          <div class="tl-date">2018 – 2022</div>
+          <div class="tl-spine"><div class="tl-dot"></div><div class="tl-conn"></div></div>
+          <div class="tl-content">
+            <div class="tl-role">Team Lead → Senior Associate → Associate</div>
+            <div class="tl-org">Paytm Payments Bank</div>
+            <div class="tl-detail">Analytics, operations & fintech · India</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <p class="sec-label reveal">Core skills & tools</p>
+      <div class="skill-grid">
+        <div class="s-item reveal stagger-1"><i class="ti ti-credit-card" aria-hidden="true"></i>UPI & Payments</div>
+        <div class="s-item reveal stagger-1"><i class="ti ti-database" aria-hidden="true"></i>PL/SQL & Hive SQL</div>
+        <div class="s-item reveal stagger-2"><i class="ti ti-chart-bar" aria-hidden="true"></i>Power BI</div>
+        <div class="s-item reveal stagger-2"><i class="ti ti-cloud" aria-hidden="true"></i>Microsoft Azure</div>
+        <div class="s-item reveal stagger-3"><i class="ti ti-file-description" aria-hidden="true"></i>BRD / FRD / User Stories</div>
+        <div class="s-item reveal stagger-3"><i class="ti ti-git-branch" aria-hidden="true"></i>Agile / Scrum (CSM®)</div>
+        <div class="s-item reveal stagger-4"><i class="ti ti-robot" aria-hidden="true"></i>RPA Implementation</div>
+        <div class="s-item reveal stagger-4"><i class="ti ti-topology-star" aria-hidden="true"></i>API Integration Specs</div>
+        <div class="s-item reveal stagger-1"><i class="ti ti-table" aria-hidden="true"></i>Excel VBA</div>
+        <div class="s-item reveal stagger-2"><i class="ti ti-users" aria-hidden="true"></i>Stakeholder Management</div>
+        <div class="s-item reveal stagger-3"><i class="ti ti-list-check" aria-hidden="true"></i>UAT & Sprint Planning</div>
+        <div class="s-item reveal stagger-4"><i class="ti ti-sitemap" aria-hidden="true"></i>UML Diagramming</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <p class="sec-label reveal">Get in touch</p>
+      <p class="reveal stagger-1" style="font-size:15px;color:var(--text2);margin-bottom:1.5rem;max-width:480px;">Open to Technical BA, Product Owner, Scrum Master, and Azure Analyst opportunities — globally.</p>
+      <div class="contact-row reveal stagger-2">
+        <a class="c-link" href="mailto:nikitagupta24ng@gmail.com">
+          <i class="ti ti-mail" aria-hidden="true"></i>nikitagupta24ng@gmail.com
+        </a>
+        <a class="c-link" href="https://www.linkedin.com/in/nikita-guptab00299b6" target="_blank" rel="noopener">
+          <i class="ti ti-brand-linkedin" aria-hidden="true"></i>LinkedIn
+        </a>
+        <span class="pill">Aligarh, Uttar Pradesh, India</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Nikita Gupta · Built with care</p>
+    </div>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          e.target.querySelectorAll('[data-count]').forEach(animateCount);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    function animateCount(el) {
+      const target = parseInt(el.dataset.count);
+      const suffix = el.dataset.suffix || '';
+      const duration = 900;
+      const start = performance.now();
+      const tick = (now) => {
+        const p = Math.min((now - start) / duration, 1);
+        const ease = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(ease * target) + suffix;
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
+
+    document.querySelectorAll('.stat [data-count]').forEach(el => {
+      const sio = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) { animateCount(el); sio.unobserve(e.target); }
+        });
+      }, { threshold: 0.5 });
+      sio.observe(el.closest('.stat'));
+    });
+  </script>
+
+</body>
+</html>
